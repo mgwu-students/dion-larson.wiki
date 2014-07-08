@@ -1,6 +1,6 @@
 ## Game Design
 ### Objective
-Collect all the bacon in each level. Levels should feature a single puzzle and not consist of only reflex based challenges. This rule might be broken in early levels since they will be teaching the controls.
+Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
 
 ### Gameplay Mechanics
 The game uses normal platformer physics. A player can move, jump and climb. Enemies are killed by jumping on top of them. The world contains the player, enemies, platforms, and objects (e.g. bacon, keys, gates).
