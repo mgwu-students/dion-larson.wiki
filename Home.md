@@ -1,4 +1,4 @@
-## Game Design
+# Game Design
 ### Objective
 Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
 
